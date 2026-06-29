@@ -10,3 +10,18 @@ Gemfile.lock
 # Ingore files created by npm
 node_modules
 package-lock.json
+
+# Ignore Bundler and vendor directories created by local installs
+.bundle/
+vendor/
+vendor/bundle/
+
+# Ignore generated JS and build artifacts
+assets/js/main.min.js
+
+# macOS
+.DS_Store
+
+# Sass/Jekyll caches
+.sass-cache/
+.jekyll-cache/
