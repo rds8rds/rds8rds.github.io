@@ -11,7 +11,7 @@ locale                   : "en-US"
 title                    : "Rudra Sarkar / Academic Site"
 title_separator          : "-"
 name                     : &name "Rudra Sarkar"
-description              : &description "personal description"
+description              : &description "Graduate researcher and software engineer focused on computer vision, deep learning, and backend systems."
 url                      : https://rds8rds.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "academicpages/academicpages.github.io"
@@ -22,32 +22,32 @@ repository               : "academicpages/academicpages.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Rudra Sarkar"
   pronouns         : # example: "she/her"  
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Earth"
-  employer         : "Red Brick University"
-  uri              : # URL
-  email            : "none@example.org" 
+  bio              : "Graduate Research Assistant, and former Backend Software Engineer with research interests in Human Factors in Software Engineering, Empirical Software Engineering, Natural Language Processing, and Human-Computer Interaction. Currently focusing on analyzing anti-social behavior in software engineering contexts."
+  location         : "Omaha, Nebraska"
+  employer         : "University of Nebraska Omaha"
+  # uri              : "https://rds8rds.github.io"
+  email            : "rudra.sarkar.ruet@gmail.com" 
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=PS_CX0AAAAAJ"
+  googlescholar    : # URL
   impactstory      : # URL
-  orcid            : "http://orcid.org/yourorcidurl"
-  pubmed           : "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
-  researchgate     : # URL
+  orcid            : https://orcid.org/0009-0004-6538-8728
+  pubmed           : # URL
+  researchgate     : https://www.researchgate.net/profile/Rudra-Sarkar-7
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : "rds8rds"
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
-
+  leetcode         : "rds8rds"
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
+  bluesky          : #"bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
@@ -56,7 +56,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : rudra-sarkar-a01889341/
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
@@ -129,9 +129,11 @@ og_image                 :  # Open Graph/Twitter default site image
 # For specifying social profiles
 # - https://developers.google.com/structured-data/customize/social-profiles
 social:
-  type                   : # Person or Organization (defaults to Person)
-  name                   : # If the user or organization name differs from the site's name
-  links: # An array of links to social media profiles
+  type                   : Person
+  name                   : Rudra Sarkar
+  links:
+    - https://github.com/rds8rds
+    - https://rds8rds.github.io
 
 
 # Analytics

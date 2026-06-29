@@ -1,7 +1,7 @@
 ---
-title: "Portfolio item number 1"
-excerpt: "Short description of portfolio item number 1<br/><img src='/images/500x300.png'>"
+title: "Testsprint360 Subscription Platform"
+excerpt: "Backend and subscription-management work for a software automation platform built with Spring Boot, PostgreSQL, and RabbitMQ."
 collection: portfolio
 ---
 
-This is an item in your portfolio. It can be have images or nice text. If you name the file .md, it will be parsed as markdown. If you name the file .html, it will be parsed as HTML. 
+I contributed to the website subscription-management project and intermediate backend processor for Testsprint360.com. The work covered backend logic, database design, automation support, and CI/CD pipeline improvements.
